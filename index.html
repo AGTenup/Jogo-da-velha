@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha Moderno</title>
+    <meta name="description" content="Jogue o Jogo da Velha contra outro jogador ou contra o PC em um visual moderno e responsivo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>Jogo da Velha</h1>
+        </header>
+        
+        <div class="menu active" id="menu">
+            <h2>Escolha o modo de jogo</h2>
+            <div class="mode-buttons">
+                <button id="btn-pvp" class="btn option-btn">Jogador vs Jogador</button>
+                <button id="btn-pvc" class="btn option-btn">Jogador vs PC</button>
+            </div>
+            <div id="difficulty-selector" class="hidden">
+                <p>Nível do Computador:</p>
+                <div class="mode-buttons small">
+                    <button id="btn-easy" class="btn diff-btn">Fácil</button>
+                    <button id="btn-hard" class="btn diff-btn active-diff">Imbatível</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="game hidden" id="game">
+            <div class="status-bar">
+                <div class="player-turn" id="turn-indicator">Vez de: <span id="current-player">X</span></div>
+                <div class="scores" id="scores">
+                    <span id="score-x">X: 0</span>
+                    <span id="score-o">O: 0</span>
+                </div>
+            </div>
+            
+            <div class="board" id="board">
+                <div class="cell" id="cell-0" data-index="0"></div>
+                <div class="cell" id="cell-1" data-index="1"></div>
+                <div class="cell" id="cell-2" data-index="2"></div>
+                <div class="cell" id="cell-3" data-index="3"></div>
+                <div class="cell" id="cell-4" data-index="4"></div>
+                <div class="cell" id="cell-5" data-index="5"></div>
+                <div class="cell" id="cell-6" data-index="6"></div>
+                <div class="cell" id="cell-7" data-index="7"></div>
+                <div class="cell" id="cell-8" data-index="8"></div>
+            </div>
+
+            <div class="controls">
+                <button id="btn-restart" class="btn action-btn">Reiniciar Teste</button>
+                <button id="btn-menu" class="btn action-btn secondary">Menu</button>
+            </div>
+        </div>
+
+        <div class="modal hidden" id="result-modal">
+            <div class="modal-content glass">
+                <h2 id="result-message">Vitória de X!</h2>
+                <button id="btn-play-again" class="btn option-btn">Jogar Novamente</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
